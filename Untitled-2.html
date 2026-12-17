@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My App Portfolio</title>
+    <style>
+        /* Reset default browser spacing */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background-color: #f4f4f9;
+            color: #333;
+        }
+
+        /* Navbar Styling */
+        .navbar {
+            background-color: #2c3e50;
+            overflow: hidden;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        .navbar .logo {
+            color: #ffffff;
+            font-size: 22px;
+            font-weight: bold;
+            padding: 15px 0;
+            text-decoration: none;
+        }
+
+        .navbar-links {
+            list-style: none;
+            display: flex;
+        }
+
+        .navbar-links li a {
+            display: block;
+            color: #ffffff;
+            text-align: center;
+            padding: 18px 20px;
+            text-decoration: none;
+            transition: background-color 0.3s;
+        }
+
+        .navbar-links li a:hover {
+            background-color: #1abc9c;
+        }
+
+        /* Main Screen Container */
+        .main-container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .main-container h1 {
+            margin-bottom: 30px;
+            color: #2c3e50;
+        }
+
+        /* Flexbox to hold the two App Lab iframes side-by-side */
+        .apps-wrapper {
+            display: flex;
+            justify-content: center;
+            gap: 40px; /* Space between the two apps */
+            flex-wrap: wrap; /* Stacks them on smaller screens */
+        }
+
+        .app-card {
+            background: #ffffff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .app-card h2 {
+            margin-bottom: 15px;
+            font-size: 18px;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <a href="#" class="logo">My Website</a>
+        <ul class="navbar-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#app1">App 1</a></li>
+            <li><a href="#app2">App 2</a></li>
+            <li><a href="#about">About</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Screen Content -->
+    <main class="main-container" id="home">
+        <h1>My Code.org Projects</h1>
+        
+        <div class="apps-wrapper">
+            <!-- First App Embed -->
+            <div class="app-card" id="app1">
+                <h2>Project 1</h2>
+                <iframe width="392" height="620" style="border: 0px;" src="https://studio.code.org/projects/applab/6Ezq99bE-1E2b-2Fj1-9OON-Ez9qb2EEOTO2/embed?nosource"></iframe>
+            </div>
+
+            <!-- Second App Embed -->
+            <div class="app-card" id="app2">
+                <h2>Project 2</h2>
+                <iframe width="392" height="620" style="border: 0px;" src="https://studio.code.org/projects/applab/qTj62FE9-88O1-2TT6-z2bv-9b622Ob8Ejzj/embed?nosource"></iframe>
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>
